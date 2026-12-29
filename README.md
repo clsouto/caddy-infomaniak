@@ -5,7 +5,7 @@ Caddy built with the [Infomaniak DNS plugin](https://github.com/caddy-dns/infoma
 ## Image
 
 ```
-ghcr.io/claudflare/caddy-infomaniak:latest
+ghcr.io/clsouto/caddy-infomaniak:latest
 ```
 
 Multi-arch: `linux/amd64`, `linux/arm64`.
@@ -31,7 +31,7 @@ From the [Caddy docs](https://caddyserver.com/docs/running#docker-compose), with
 ```yaml
 services:
   caddy:
-    image: ghcr.io/claudflare/caddy-infomaniak:latest
+    image: ghcr.io/clsouto/caddy-infomaniak:latest
     restart: unless-stopped
     ports:
       - "80:80"
